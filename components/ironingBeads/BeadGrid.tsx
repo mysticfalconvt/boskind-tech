@@ -2,7 +2,9 @@ import { BeadCell } from '@/components/ironingBeads/BeadCell';
 import { useIroningBeadsStore } from '@/stateHooks/ironingBeadsStore';
 import React, { useCallback, useRef, useState } from 'react';
 
-export const BeadGrid: React.FC = () => {
+// Rendered only when a project is selected (see BeadGrid below), so every
+// hook here runs on every render.
+const BeadGridEditor: React.FC = () => {
   const {
     currentProject,
     selectedTool,
@@ -24,15 +26,7 @@ export const BeadGrid: React.FC = () => {
   });
   const gridRef = useRef<HTMLDivElement>(null);
 
-  if (!currentProject) {
-    return (
-      <div className="flex items-center justify-center h-96 bg-base-200 rounded-lg">
-        <p className="text-base-content opacity-60">No project selected</p>
-      </div>
-    );
-  }
-
-  const { beadData, gridSize } = currentProject;
+  const { beadData, gridSize } = currentProject!;
 
   const handleCellClick = useCallback(
     (x: number, y: number) => {
@@ -187,4 +181,16 @@ export const BeadGrid: React.FC = () => {
       </div>
     </div>
   );
+};
+
+export const BeadGrid: React.FC = () => {
+  const { currentProject } = useIroningBeadsStore();
+  if (!currentProject) {
+    return (
+      <div className="flex items-center justify-center h-96 bg-base-200 rounded-lg">
+        <p className="text-base-content opacity-60">No project selected</p>
+      </div>
+    );
+  }
+  return <BeadGridEditor />;
 };

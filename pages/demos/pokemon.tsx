@@ -1,7 +1,5 @@
 import CassidooFooter from "@/components/CassidooFooter";
-import exp from "constants";
-import { type } from "os";
-import React, { use } from "react";
+import React from "react";
 type Pokemon = {
   name: string;
   url: string;

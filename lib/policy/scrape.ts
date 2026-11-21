@@ -44,7 +44,7 @@ export function parsePolicyIndexHtml(html: string): ScrapedPolicy[] {
   const out: ScrapedPolicy[] = [];
   const seen = new Set<string>();
   let m: RegExpExecArray | null;
-  // eslint-disable-next-line no-cond-assign
+   
   while ((m = anchorRe.exec(html)) !== null) {
     const sourceUrl = m[1].trim();
     if (seen.has(sourceUrl)) continue;

@@ -10,8 +10,8 @@ export default async function handler(
   req: NextApiRequest,
   res: NextApiResponse
 ) {
-  let { text } = req.headers;
-  let { body } = req;
+  const { text } = req.headers;
+  const { body } = req;
 
   const textToSend = body.msg;
 

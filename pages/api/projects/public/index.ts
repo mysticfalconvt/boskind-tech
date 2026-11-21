@@ -38,7 +38,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       conditions.push(eq(projects.gridHeight, parseInt(gridHeight)));
     }
 
-    let queryBuilder = db
+    const queryBuilder = db
       .select({
         id: projects.id,
         name: projects.name,

@@ -136,7 +136,7 @@ export interface FeatureProps {
   link: string;
 }
 
-const Feature = (props: FeatureProps): JSX.Element => {
+const Feature = (props: FeatureProps): React.JSX.Element => {
   const { title, link, description } = props;
   return (
     <a href={link} className="">
@@ -154,7 +154,7 @@ export interface TitleProps {
   description: string;
 }
 
-const Title = (props: TitleProps): JSX.Element => {
+const Title = (props: TitleProps): React.JSX.Element => {
   const { title, description } = props;
   return (
     <div className="flex flex-col place-content-evenly sm:flex">

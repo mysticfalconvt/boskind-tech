@@ -11,7 +11,7 @@ const isIsomorphic = (stringA: string, stringB: string) => {
     return { str1Char: char, str2Char: stringB[index] };
   });
 
-  let mappingsArray: [string, string][] = [];
+  const mappingsArray: [string, string][] = [];
   let inValid = false;
   map.forEach((char) => {
     const found = mappingsArray.find((mapping) => mapping[0] === char.str1Char);

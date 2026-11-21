@@ -15,9 +15,9 @@ export async function extractPdfText(bytes: Uint8Array): Promise<string> {
   const pdf = await getDocumentProxy(bytes);
   const lines: string[] = [];
   for (let p = 1; p <= pdf.numPages; p++) {
-    // eslint-disable-next-line no-await-in-loop
+     
     const page = await pdf.getPage(p);
-    // eslint-disable-next-line no-await-in-loop
+     
     const content = await page.getTextContent();
     let line = '';
     let lastY: number | null = null;

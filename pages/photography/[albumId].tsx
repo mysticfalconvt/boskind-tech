@@ -81,7 +81,7 @@ export const getStaticProps = async (context: GetStaticPropsContext) => {
   try {
     const albumId = (context.params?.albumId as string) || defaultAlbumId;
     const albumList = await getAlbumList();
-    let albumNamesById: Record<string, string> = {};
+    const albumNamesById: Record<string, string> = {};
     albumList.forEach((album: any) => {
       if (album.shared === true && album.albumName.includes('**')) {
         albumNamesById[album.id] = album.albumName.replace(/\*\*/g, '');
@@ -140,7 +140,7 @@ export const getStaticProps = async (context: GetStaticPropsContext) => {
 
 export const getStaticPaths = async () => {
   const albumList = await getAlbumList();
-  let albumNamesById: Record<string, string> = {};
+  const albumNamesById: Record<string, string> = {};
   albumList?.forEach((album: any) => {
     if (album.shared === true && album.albumName.includes('**')) {
       albumNamesById[album.id] = album.albumName.replace(/\*\*/g, ''); // Remove ** from display name

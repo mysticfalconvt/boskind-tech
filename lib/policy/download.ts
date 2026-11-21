@@ -64,7 +64,7 @@ function buildConfirmUrl(html: string, fallbackId: string | null): string | null
   const params = new URLSearchParams();
   const hiddenRe = /<input[^>]+type="hidden"[^>]*>/gi;
   let m: RegExpExecArray | null;
-  // eslint-disable-next-line no-cond-assign
+   
   while ((m = hiddenRe.exec(html)) !== null) {
     const tag = m[0];
     const name = tag.match(/name="([^"]+)"/)?.[1];

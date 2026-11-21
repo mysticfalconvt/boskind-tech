@@ -26,7 +26,7 @@ const formatDate = (dateString: string) => {
 export default function PhotoCarousel({
   photoList,
   albumName,
-}: PhotoCarouselProps): JSX.Element {
+}: PhotoCarouselProps): React.JSX.Element {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isPlaying, setIsPlaying] = useState(true);

@@ -7,7 +7,6 @@ import {
   Incentives,
   FinancingOption,
   SystemFinancialAnalysis,
-  BatteryPerformance,
   ProductionConsumption,
 } from './types';
 

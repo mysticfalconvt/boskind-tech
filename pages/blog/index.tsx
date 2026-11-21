@@ -16,7 +16,7 @@ export default function BlogHome({ postsData }: { postsData: Post[] }) {
       <h1 className="text-3xl m-10 text-base-content">Blog Home</h1>
       <div className="flex flex-wrap items-fill gap-3 justify-center mx-4 h-full">
         {postsData.map((post) => (
-          <BlogCard post={post} />
+          <BlogCard key={post.slug} post={post} />
         ))}
       </div>
     </div>

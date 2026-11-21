@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState } from 'react';
 import { useIroningBeadsStore } from '@/stateHooks/ironingBeadsStore';
 import { ERASER_TOOL } from '@/constants/ironingBeads';
 import { CustomColorPicker } from './CustomColorPicker';

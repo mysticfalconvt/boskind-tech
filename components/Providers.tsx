@@ -1,14 +1,12 @@
 "use client";
 import { useLocalStorage } from "@mantine/hooks";
-import React, { Children } from "react";
-import { QueryClient, QueryClientProvider } from "react-query";
+import React from "react";
 
 interface ProvidersProps {
   children: React.ReactNode;
 }
 
 export default function Providers({ children }: ProvidersProps) {
-  const queryClient = new QueryClient();
   const [themeStorage] = useLocalStorage({
     key: "theme",
     defaultValue: "winter",
@@ -21,7 +19,7 @@ export default function Providers({ children }: ProvidersProps) {
 
   return (
     <>
-      <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+      {children}
     </>
   );
 }

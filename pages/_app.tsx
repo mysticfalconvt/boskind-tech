@@ -8,6 +8,17 @@ import Script from 'next/script';
 import React from 'react';
 import '../styles/globals.css';
 
+// Initialise once when the app loads, not on every render.
+Sentry.init({
+  dsn: 'https://6b7dc650ff75f3542fe1c7a7ce3704fe@o4506610880741376.ingest.sentry.io/4506612007174144',
+  integrations: [Sentry.browserTracingIntegration()],
+  // Set 'tracePropagationTargets' to control for which URLs distributed tracing should be enabled
+  tracePropagationTargets: ['localhost', /^https:\/\/yourserver\.io\/api/],
+  // Performance Monitoring
+  tracesSampleRate: 1.0, //  Capture 100% of the transactions
+  enabled: process.env.NODE_ENV === 'production',
+});
+
 const FiraCode = Fira_Code({
   subsets: ['latin'],
   display: 'swap',
@@ -42,15 +53,6 @@ export default function App({
   const umamiDomains = process.env.NEXT_PUBLIC_UMAMI_DOMAINS;
   const umamiHostUrl = process.env.NEXT_PUBLIC_UMAMI_HOST_URL;
 
-  Sentry.init({
-    dsn: 'https://6b7dc650ff75f3542fe1c7a7ce3704fe@o4506610880741376.ingest.sentry.io/4506612007174144',
-    integrations: [Sentry.browserTracingIntegration()],
-    // Set 'tracePropagationTargets' to control for which URLs distributed tracing should be enabled
-    tracePropagationTargets: ['localhost', /^https:\/\/yourserver\.io\/api/],
-    // Performance Monitoring
-    tracesSampleRate: 1.0, //  Capture 100% of the transactions
-    enabled: isProduction,
-  });
   return (
     <main className={`${FiraCode.className} `}>
       <Head>
@@ -79,7 +81,6 @@ export default function App({
             className="drawer-content h-full w-full"
             style={{ scrollbarGutter: 'stable' }}
           >
-            {/* @ts-ignore */}
             <Component {...pageProps} />
           </div>
         </div>

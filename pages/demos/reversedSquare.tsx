@@ -9,8 +9,8 @@ function isReversedSquare(n: number) {
 }
 
 function generateReversedSquareList(max: number) {
-  const squareList: Number[] = [];
-  const reversedSquareList: Number[] = [];
+  const squareList: number[] = [];
+  const reversedSquareList: number[] = [];
   for (let i = 1; i <= max; i++) {
     const squareOfNumber = i * i;
     squareList.push(squareOfNumber);

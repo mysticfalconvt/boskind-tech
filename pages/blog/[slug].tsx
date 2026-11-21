@@ -39,10 +39,11 @@ export default function BlogPost({
             const inline = !match;
             return !inline && match ? (
               <SyntaxHighlighter
-                children={String(children).replace(/\n$/, "")}
                 language={match[1]}
                 className="bg-secondary text-secondary-content mx-10 my-3 mockup-code"
-              />
+              >
+                {String(children).replace(/\n$/, "")}
+              </SyntaxHighlighter>
             ) : (
               <div className="bg-secondary text-secondary-content mx-10 my-3 mockup-code">
                 <pre>
@@ -69,7 +70,7 @@ export default function BlogPost({
             if (props.alt?.includes("icon")) {
               return (
                 <Image
-                  src={props.src || ""}
+                  src={typeof props.src === "string" ? props.src : ""}
                   alt={props.alt || ""}
                   width={200}
                   height={200}
@@ -80,7 +81,7 @@ export default function BlogPost({
             }
             return (
               <Image
-                src={props.src || ""}
+                src={typeof props.src === "string" ? props.src : ""}
                 alt={props.alt || ""}
                 width={500}
                 height={400}

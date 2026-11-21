@@ -34,22 +34,6 @@ export const DesignCanvasView: React.FC<DesignCanvasViewProps> = ({ onBackToProj
     }
   };
 
-  if (!currentProject) {
-    return (
-      <div className="flex items-center justify-center h-screen">
-        <div className="text-center">
-          <p className="text-gray-500 mb-4">No project selected</p>
-          <button
-            onClick={handleBackToProjects}
-            className="btn btn-primary px-4 py-2 text-white rounded-lg"
-          >
-            Back to Projects
-          </button>
-        </div>
-      </div>
-    );
-  }
-
   const handleSave = async () => {
     setSaveStatus('saving');
     saveProject();
@@ -124,6 +108,24 @@ export const DesignCanvasView: React.FC<DesignCanvasViewProps> = ({ onBackToProj
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [showClearConfirm]);
+
+  // After every hook: returning earlier would change the hook count when a
+  // project loads or is cleared.
+  if (!currentProject) {
+    return (
+      <div className="flex items-center justify-center h-screen">
+        <div className="text-center">
+          <p className="text-gray-500 mb-4">No project selected</p>
+          <button
+            onClick={handleBackToProjects}
+            className="btn btn-primary px-4 py-2 text-white rounded-lg"
+          >
+            Back to Projects
+          </button>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-base-200">

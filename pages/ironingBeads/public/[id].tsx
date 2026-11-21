@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
-import { useIroningBeadsStore } from '@/stateHooks/ironingBeadsStore';
 import { PublicProjectViewer } from '../../../components/ironingBeads/PublicProjectViewer';
 import { IroningBeadsErrorBoundary } from '@/components/ironingBeads/IroningBeadsPage';
 

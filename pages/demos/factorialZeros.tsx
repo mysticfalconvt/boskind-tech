@@ -1,5 +1,5 @@
 import CassidooFooter from "@/components/CassidooFooter";
-import React, { use } from "react";
+import React from "react";
 
 export default function factorialZeros() {
   const [number, setNumber] = React.useState(0);
