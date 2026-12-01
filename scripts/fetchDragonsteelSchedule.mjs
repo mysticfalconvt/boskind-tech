@@ -15,12 +15,27 @@ const OUT = join(
   '../lib/dragonsteel/schedule.json',
 );
 
+// The AJAX endpoints need the session cookie and the CSRF token the schedule
+// page embeds (passed to an inline script as `})("<token>")`), so load it first.
+const page = await fetch(`${BASE}/ed/schedule/${SLUG}`, {
+  headers: { 'User-Agent': 'Mozilla/5.0' },
+});
+if (!page.ok) throw new Error(`schedule page: HTTP ${page.status}`);
+const cookie = page.headers
+  .getSetCookie()
+  .map((c) => c.split(';')[0])
+  .join('; ');
+const csrf = (await page.text()).match(/\}\)\("([0-9a-f]{20,})"\)/)?.[1];
+if (!csrf) throw new Error('schedule page: CSRF token not found');
+
 async function post(path, body) {
   const res = await fetch(BASE + path, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       'X-Requested-With': 'XMLHttpRequest',
+      'X-CSRF-Token': csrf,
+      Cookie: cookie,
       'User-Agent': 'Mozilla/5.0',
     },
     body: JSON.stringify(body),
@@ -53,6 +68,22 @@ function parseDescription(html) {
       .map((p) => p.trim())
       .filter(Boolean);
     rest = rest.slice(m[0].length);
+  } else if (!/<[a-z]/i.test(rest)) {
+    // Some descriptions arrive with markup stripped, so the panelist list runs
+    // straight into the body ("Jane Doe, John SmithJoin us...") or is split
+    // off only by a newline. Split at that newline, or at the first
+    // lowercase-to-uppercase seam after the last comma.
+    const plain = rest.match(
+      /^((?:[^,!?\n]{2,40}, )+[^,!?\n]*?)(?:\n+|(?<=[a-z)])(?=[A-Z][a-z]))(.*)$/s,
+    );
+    if (plain) {
+      panelists = decode(plain[1])
+        .split(',')
+        .map((p) => p.trim())
+        .filter(Boolean);
+      // Paragraph breaks were lost too; restore them after sentence ends
+      rest = plain[2].replace(/([.!?])(?=[A-Z])/g, '$1\n\n');
+    }
   }
   const description = decode(
     rest.replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ''),

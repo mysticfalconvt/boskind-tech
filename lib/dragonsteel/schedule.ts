@@ -69,11 +69,13 @@ export function minutesOf(ts: string): number {
 }
 
 export function endMinutes(s: Session): number {
-  return s.end ? minutesOf(s.end) : minutesOf(s.start) + 60;
+  if (!s.end) return minutesOf(s.start) + 60;
+  // Events running to midnight end on the next day's date
+  return minutesOf(s.end) + (s.end.slice(0, 10) > s.date ? 24 * 60 : 0);
 }
 
 export function formatMinutes(mins: number): string {
-  const h = Math.floor(mins / 60);
+  const h = Math.floor(mins / 60) % 24;
   const m = mins % 60;
   const suffix = h >= 12 ? 'pm' : 'am';
   const h12 = h % 12 === 0 ? 12 : h % 12;
