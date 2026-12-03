@@ -129,6 +129,33 @@ export function layoutLanes(sessions: Session[]): PlacedSession[] {
   return placed;
 }
 
+/**
+ * Lane layout for one room, capped at `maxLanes` so busy rooms stay readable.
+ * In a cluster that needs more lanes, the first `maxLanes - 1` lanes are kept
+ * and everything else goes into hourly overflow buckets for the last lane.
+ */
+export function capLanes(sessions: Session[], maxLanes: number) {
+  const placed = layoutLanes(sessions);
+  const shown: PlacedSession[] = [];
+  const overflow = new Map<number, Session[]>();
+  for (const p of placed) {
+    if (p.lanes <= maxLanes) {
+      shown.push(p);
+    } else if (p.lane < maxLanes - 1) {
+      shown.push({ ...p, lanes: maxLanes });
+    } else {
+      const hour = Math.floor(minutesOf(p.session.start) / 60) * 60;
+      overflow.set(hour, [...(overflow.get(hour) ?? []), p.session]);
+    }
+  }
+  return {
+    shown,
+    overflow: Array.from(overflow, ([min, hidden]) => ({ min, sessions: hidden })),
+    lanes: Math.max(1, ...shown.map((p) => p.lanes)),
+    crowded: overflow.size > 0,
+  };
+}
+
 /** Everyone on any panel, alphabetical, with the sessions they're in */
 export const people: { name: string; sessions: Session[] }[] = (() => {
   const byName = new Map<string, Session[]>();

@@ -3,7 +3,13 @@ import { formatMinutes } from '@/lib/dragonsteel/schedule';
 
 export const PX_PER_MIN = 1.4;
 
-type Column = { key: string; label: React.ReactNode; content: React.ReactNode };
+type Column = {
+  key: string;
+  label: React.ReactNode;
+  content: React.ReactNode;
+  /** Overrides `minColumnWidth` for this column */
+  minWidth?: number;
+};
 
 type Props = {
   startMin: number;
@@ -36,6 +42,7 @@ export default function TimeGrid({
       behavior: 'smooth',
     });
   }, [scrollToMin, startMin]);
+  const widths = columns.map((c) => c.minWidth ?? minColumnWidth);
   const hours: number[] = [];
   for (let m = startMin; m <= endMin; m += 60) hours.push(m);
 
@@ -48,8 +55,8 @@ export default function TimeGrid({
         className="grid"
         style={{
           // Explicit min width so sticky cells stay pinned while scrolling sideways
-          minWidth: `calc(4rem + ${columns.length * minColumnWidth}px)`,
-          gridTemplateColumns: `4rem repeat(${columns.length}, minmax(${minColumnWidth}px, 1fr))`,
+          minWidth: `calc(4rem + ${widths.reduce((a, b) => a + b, 0)}px)`,
+          gridTemplateColumns: `4rem ${widths.map((w) => `minmax(${w}px, ${w}fr)`).join(' ')}`,
         }}
       >
         <div className="sticky left-0 top-0 z-30 border-b border-base-300 bg-base-200" />

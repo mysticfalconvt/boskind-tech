@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Head from 'next/head';
 import { useRouter } from 'next/router';
 import {
+  BsArrowLeft,
+  BsArrowsAngleExpand,
   BsBarChartSteps,
   BsPeopleFill,
   BsShare,
@@ -19,8 +21,10 @@ import ShareModal from '@/components/dragonsteel/ShareModal';
 import TimeGrid, { PX_PER_MIN } from '@/components/dragonsteel/TimeGrid';
 import {
   buildIcs,
+  capLanes,
   decodeShare,
   endMinutes,
+  formatMinutes,
   layoutLanes,
   matchesFilters,
   minutesOf,
@@ -33,6 +37,8 @@ import {
 const STARRED_KEY = 'dragonsteel-starred';
 const MY_SCHEDULE = 'mine';
 const FRIEND = 'friend';
+// Busier rooms collapse the rest into "+N more" chips that open the room alone
+const MAX_ROOM_LANES = 3;
 
 const startMin = Math.floor(Math.min(...schedule.sessions.map((s) => minutesOf(s.start))) / 60) * 60;
 const endMin = Math.ceil(Math.max(...schedule.sessions.map(endMinutes)) / 60) * 60;
@@ -73,6 +79,8 @@ export default function DragonsteelPage() {
   const [shareOpen, setShareOpen] = useState(false);
   // Someone else's picks, from a shared ?s=...&n=... link
   const [friend, setFriend] = useState<{ name: string; ids: Set<number> } | null>(null);
+  // One room opened on its own, scrolled to `min`
+  const [focus, setFocus] = useState<{ room: string; min: number | null } | null>(null);
   const router = useRouter();
 
   useEffect(() => {
@@ -244,6 +252,56 @@ export default function DragonsteelPage() {
   const daySessions = (locationId: string) =>
     schedule.sessions.filter((s) => s.date === view && s.locationId === locationId);
 
+  const focusRoom =
+    !pickedIds && focus ? schedule.locations.find((l) => l.id === focus.room) : undefined;
+  const openRoom = (room: string, min: number | null = null) => setFocus({ room, min });
+
+  // A focused room shows every lane; otherwise busy rooms are capped
+  const rooms = (focusRoom ? [focusRoom] : schedule.locations).map((loc) => ({
+    loc,
+    ...capLanes(daySessions(loc.id), focusRoom ? Infinity : MAX_ROOM_LANES),
+  }));
+
+  const overflowChip = (
+    roomId: string,
+    { min, sessions }: { min: number; sessions: Session[] },
+    box: React.ComponentProps<typeof SessionBlock>['box'],
+  ) => (
+    <button
+      key={`more-${min}`}
+      type="button"
+      className={`absolute flex flex-col items-start justify-center overflow-hidden rounded-md border border-dashed border-base-content/30 bg-base-200 px-1.5 text-left text-xs leading-tight hover:bg-base-300 ${
+        filtering && !sessions.some(isMatch) ? 'opacity-40' : ''
+      }`}
+      style={box}
+      onClick={() => openRoom(roomId, min)}
+      title={sessions.map((s) => s.title).join('\n')}
+    >
+      <span className="font-semibold">
+        {sessions.some((s) => starred.has(s.id)) && (
+          <BsStarFill className="mr-1 inline text-warning" />
+        )}
+        +{sessions.length} more
+      </span>
+      <span className="text-base-content/60">starting {formatMinutes(min)}</span>
+    </button>
+  );
+
+  const roomButton = (id: string, crowded: boolean, children: React.ReactNode) =>
+    focusRoom ? (
+      children
+    ) : (
+      <button
+        type="button"
+        className="cursor-pointer text-left hover:underline"
+        onClick={() => openRoom(id)}
+        title="Open this room on its own"
+      >
+        {children}
+        {crowded && <BsArrowsAngleExpand className="ml-1 inline text-base-content/60" />}
+      </button>
+    );
+
   const columns =
     pickedIds
       ? schedule.dates.map((d, i) => ({
@@ -254,13 +312,24 @@ export default function DragonsteelPage() {
             return block(session, box, { showLocation: true, showPanelists });
           }),
         }))
-      : schedule.locations.map((loc) => ({
+      : rooms.map(({ loc, shown, overflow, lanes, crowded }) => ({
           key: loc.id,
-          label: loc.name,
-          content: daySessions(loc.id).map((s) => {
-            const { box, showPanelists } = gridBox(s);
-            return block(s, box, { showPanelists });
-          }),
+          label: roomButton(loc.id, crowded, loc.name),
+          minWidth: Math.max(170, lanes * (focusRoom ? 160 : 120)),
+          content: [
+            ...shown.map(({ session, lane, lanes: n }) => {
+              const { box, showPanelists } = gridBox(session, lane, n);
+              return block(session, box, { showPanelists });
+            }),
+            ...overflow.map((o) =>
+              overflowChip(loc.id, o, {
+                top: (o.min - startMin) * PX_PER_MIN,
+                height: 60 * PX_PER_MIN - 2,
+                left: `calc(${((MAX_ROOM_LANES - 1) / MAX_ROOM_LANES) * 100}% + 2px)`,
+                width: `calc(${100 / MAX_ROOM_LANES}% - 4px)`,
+              }),
+            ),
+          ],
         }));
 
   const rows =
@@ -274,21 +343,33 @@ export default function DragonsteelPage() {
             return block(session, box, { showLocation: true, showPanelists });
           }),
         }))
-      : schedule.locations.map((loc) => {
+      : rooms.map(({ loc, shown, overflow, lanes, crowded }) => {
           const [name, room] = splitRoom(loc.name);
           return {
             key: loc.id,
-            label: (
-              <div>
+            label: roomButton(
+              loc.id,
+              crowded,
+              <>
                 {name}
                 {room && <div className="font-normal text-base-content/60">{room}</div>}
-              </div>
+              </>,
             ),
-            lanes: 1,
-            content: daySessions(loc.id).map((s) => {
-              const { box, showPanelists } = timelineBox(s);
-              return block(s, box, { showPanelists });
-            }),
+            lanes,
+            content: [
+              ...shown.map(({ session, lane }) => {
+                const { box, showPanelists } = timelineBox(session, lane);
+                return block(session, box, { showPanelists });
+              }),
+              ...overflow.map((o) =>
+                overflowChip(loc.id, o, {
+                  left: (o.min - startMin) * TL_PX_PER_MIN + 2,
+                  width: 60 * TL_PX_PER_MIN - 4,
+                  top: (MAX_ROOM_LANES - 1) * LANE_HEIGHT + 3,
+                  height: LANE_HEIGHT - 6,
+                }),
+              ),
+            ],
           };
         });
 
@@ -309,7 +390,12 @@ export default function DragonsteelPage() {
           .map((s) => minutesOf(s.start)),
       )
     : null;
-  const scrollToMin = firstMatchMin !== null && Number.isFinite(firstMatchMin) ? firstMatchMin : null;
+  const scrollToMin =
+    focusRoom && focus?.min != null
+      ? focus.min
+      : firstMatchMin !== null && Number.isFinite(firstMatchMin)
+        ? firstMatchMin
+        : null;
 
   const matchCount = filtering
     ? schedule.sessions.filter(
@@ -528,6 +614,17 @@ export default function DragonsteelPage() {
               Add all to mine
             </button>
           </div>
+        </div>
+      )}
+
+      {focusRoom && (
+        <div className="mb-3 flex flex-wrap items-center gap-2 rounded-box border border-base-300 bg-base-200 px-3 py-2 text-sm">
+          <button type="button" className="btn btn-ghost btn-xs" onClick={() => setFocus(null)}>
+            <BsArrowLeft /> All rooms
+          </button>
+          <span>
+            <strong>{focusRoom.name}</strong> · {rooms[0].shown.length} sessions
+          </span>
         </div>
       )}
 
