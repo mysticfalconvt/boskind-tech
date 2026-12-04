@@ -4,7 +4,7 @@
     "slug": "Dragonsteel_Nexus",
     "eventId": 21268,
     "sourceUrl": "https://conventions.leapevent.tech/ed/schedule/Dragonsteel_Nexus",
-    "fetchedAt": "2026-12-01T15:04:30.383Z"
+    "fetchedAt": "2026-12-04T12:56:38.416Z"
   },
   "dates": [
     {
@@ -32,6 +32,10 @@
     {
       "id": "75575",
       "name": "Game Room (Room 155)"
+    },
+    {
+      "id": "75844",
+      "name": "Kingseat Casino"
     },
     {
       "id": "75274",
@@ -253,7 +257,7 @@
         "Silverlight University"
       ],
       "panelists": [
-        "Krishna Patel",
+        "Ian Riley",
         "Paul Reynard",
         "Chance Thomas",
         "Michael Bahnmiller"
@@ -459,7 +463,7 @@
       "title": "Kazu Kibuishi Signing | Thursday, December 3 (Ticket Required)",
       "date": "2026-12-03",
       "start": "2026-12-03T11:00:00",
-      "end": "2026-12-03T12:30:00",
+      "end": "2026-12-03T12:00:00",
       "locationId": "75533",
       "location": "Signing Area (Exhibit Hall C )",
       "categories": [],
@@ -994,21 +998,6 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/97/64/4/6ff1c81f-8c6c-4ebd-a034-e4cc866a7766.png"
     },
     {
-      "id": 955881,
-      "title": "Janci Patterson Signing | Thursday, December 3 (Ticket Required)",
-      "date": "2026-12-03",
-      "start": "2026-12-03T13:00:00",
-      "end": "2026-12-03T14:30:00",
-      "locationId": "75533",
-      "location": "Signing Area (Exhibit Hall C )",
-      "categories": [
-        "Featured Guest"
-      ],
-      "panelists": [],
-      "description": "Get ready to meet Janci Patterson and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Thursday, December 3, 2026\nTime: 1:00 PM–2:30 PM\nLocation: Dragonsteel Signing Area, Table 3\n\nSigning Guidelines\n\nYou may have up to four books signed. One book may be personalized, while the remaining three may receive signatures only.\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 12:45 PM. Please check in during the first hour of your signing window, no later than 2:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
-      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/76/5/99/0fb8d28f-6f8d-45ce-b2de-1e4915d8ce42.png"
-    },
-    {
       "id": 954569,
       "title": "Matt Dinniman + Jeff Hays Signing | Thursday, December 3 (Ticket Required)",
       "date": "2026-12-03",
@@ -1020,7 +1009,7 @@
         "Featured Guest"
       ],
       "panelists": [],
-      "description": "Get ready to meet Matt Dinniman and Jeff Hays and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Thursday, December 3, 2026\nTime: 1:00 PM–2:30 PM\nLocation: Dragonsteel Signing Area, Table 4\n\nSigning Guidelines\n\nYou may have up to four books signed. One book may be personalized, while the remaining three may receive signatures only.\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 12:45 PM. Please check in during the first hour of your signing window, no later than 2:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
+      "description": "Get ready to meet Matt Dinniman and Jeff Hays and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Thursday, December 3, 2026\n\nTime: 1:00 PM–2:30 PM\n\nLocation: Dragonsteel Signing Area, Table 4\n\nSigning Guidelines\n\nMatt Dinniman Signing Guidelines:\n\n• No posed photos or selfies but taking candid photos of Matt while he signs is okay\n\n• Two items signed/personalized per person (Matt will not sign feet)\n\n• Personalization is limited to name only (no crawler numbers, drawings, quotes, etc.)\n\n• Matt does not have luggage space to take gifts with him. Please send gifts to the following address:\n\nM. Dinniman\n\n7850 N Silverbell Rd Ste 114 - 321\n\nTucson, AZ 85743\n\n• Address to M. Dinniman NOT Matt Dinniman. This address can also be found on the FAQ page of Matt’s website, mattdinniman.com\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 12:45 PM. Please check in during the first hour of your signing window, no later than 2:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/31/57/94/a69e6974-7e45-435a-80a0-77162f95f8ef.png"
     },
     {
@@ -1061,7 +1050,7 @@
       "location": "Signing Area (Exhibit Hall C )",
       "categories": [],
       "panelists": [],
-      "description": "Get ready to meet Travis Deverell (Shirtaloon) and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Thursday, December 3, 2026\nTime: 1:00 PM–2:30 PM\nLocation: Dragonsteel Signing Area, Table 7\n\nSigning Guidelines\n\nYou may have up to four books signed. One book may be personalized, while the remaining three may receive signatures only.\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 12:45 PM. Please check in during the first hour of your signing window, no later than 2:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
+      "description": "Get ready to meet Travis Deverell and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Thursday, December 3, 2026\nTime: 1:00 PM–2:30 PM\nLocation: Dragonsteel Signing Area, Table 7\n\nSigning Guidelines\n\nYou may have up to four books signed. One book may be personalized, while the remaining three may receive signatures only.\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 12:45 PM. Please check in during the first hour of your signing window, no later than 2:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/36/74/31/8b62a630-2a0d-4ad8-9bf2-c26f465e3bd4.png"
     },
     {
@@ -1079,7 +1068,7 @@
       "panelists": [
         "Caitlin Marsh",
         "Adrian M. Gibson",
-        "Greta Kelly"
+        "Philip C. Quaintrell"
       ],
       "description": "What does it take to survive in the waters of the Cosmere? Does everything really have to evolve into crabs? What role does Investiture play in shaping life?  Where are all the sharks at? \n\nJoin us as we dive into the biology of the Cosmere with two SFF authors and a real marine biologist to explore how these fascinating creatures might function in a real ecosystem. For the sharks!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/71/96/42/b89ab53e-3884-42b5-a80d-1a51e13c5fb9.png"
@@ -1226,6 +1215,21 @@
       "panelists": [],
       "description": "Hear from the creators behind the highly anticipated trading card game, \"The Bound and the Broken: Trading Card Game\".\n\nIn \"The Bound and The Broken: Trading Card Game\", the story is yours tell. Players build their decks with one goal in mind: victory. Assemble a host of unforgettable characters, indomitable dragons, and legendary warriors to battle your opponent across your chosen plots, with the fate of the entire world at stake. In this fast-paced gauntlet, every choice matters. Can you be the hero who wins the day?",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/83/25/28/3bd6686c-813c-45cf-801e-df8329383c9d.png"
+    },
+    {
+      "id": 960672,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-03",
+      "start": "2026-12-03T14:00:00",
+      "end": "2026-12-03T15:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 960193,
@@ -1631,6 +1635,21 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/62/8/75/001c6cef-871d-4650-8036-3918885e0717.png"
     },
     {
+      "id": 960671,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-03",
+      "start": "2026-12-03T16:00:00",
+      "end": "2026-12-03T18:00:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
+    },
+    {
       "id": 954071,
       "title": "The Astronomy of  the Cosmere",
       "date": "2026-12-03",
@@ -1846,7 +1865,7 @@
     },
     {
       "id": 960273,
-      "title": "Live Auctions of the Cosmere in the Town Square",
+      "title": "Live Auctions of the Cosmere in the Plaza",
       "date": "2026-12-03",
       "start": "2026-12-03T17:00:00",
       "end": "2026-12-03T17:30:00",
@@ -1903,19 +1922,19 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/21/66/32/3b994833-def9-44a3-adc1-0cc60fee5692.png"
     },
     {
-      "id": 953020,
-      "title": "Fanderlanch Act 1",
+      "id": 960673,
+      "title": "Crownfall Tournament",
       "date": "2026-12-03",
       "start": "2026-12-03T18:00:00",
-      "end": "2026-12-03T18:30:00",
-      "locationId": "74531",
-      "location": "Roshar (Main Stage)",
+      "end": "2026-12-03T19:00:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
       "categories": [
         "Gaming"
       ],
       "panelists": [],
-      "description": "",
-      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/35/90/65/670d2487-1a71-466b-ae1c-269e7dea6427.png"
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 960071,
@@ -1931,6 +1950,21 @@
       "panelists": [],
       "description": "Join the Worldswappers for a little trinket trading fun! Whether you're offering a bit of your own creativity or hoping to discover a new treasure, come make connections, share a little joy, and leave with something memorable. You never know what treasures you'll find!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/16/36/97/283fd1e6-cf45-4d33-af1e-69adcc556d37.png"
+    },
+    {
+      "id": 953020,
+      "title": "Fanderlanche Act 1",
+      "date": "2026-12-03",
+      "start": "2026-12-03T18:20:00",
+      "end": "2026-12-03T18:45:00",
+      "locationId": "74531",
+      "location": "Roshar (Main Stage)",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/35/90/65/670d2487-1a71-466b-ae1c-269e7dea6427.png"
     },
     {
       "id": 960070,
@@ -1969,24 +2003,6 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/34/98/3/119eb858-255d-4f80-860b-be7e7eb63e5a.png"
     },
     {
-      "id": 948920,
-      "title": "Fires of December Release Event",
-      "date": "2026-12-03",
-      "start": "2026-12-03T18:30:00",
-      "end": "2026-12-03T20:30:00",
-      "locationId": "74531",
-      "location": "Roshar (Main Stage)",
-      "categories": [
-        "Brandon Sanderson"
-      ],
-      "panelists": [
-        "Brandon Sanderson",
-        "Emily Sanderson"
-      ],
-      "description": "Come celebrate the release of The Fires of December and listen to Brandon and Emily’s special keynote address. We can’t say too much more—there’s always another secret!",
-      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/34/98/3/119eb858-255d-4f80-860b-be7e7eb63e5a.png"
-    },
-    {
       "id": 958192,
       "title": "Livestream—Fires of December Release Event",
       "date": "2026-12-03",
@@ -2005,10 +2021,28 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/34/98/3/119eb858-255d-4f80-860b-be7e7eb63e5a.png"
     },
     {
+      "id": 948920,
+      "title": "Fires of December Release Event",
+      "date": "2026-12-03",
+      "start": "2026-12-03T19:00:00",
+      "end": "2026-12-03T20:30:00",
+      "locationId": "74531",
+      "location": "Roshar (Main Stage)",
+      "categories": [
+        "Brandon Sanderson"
+      ],
+      "panelists": [
+        "Brandon Sanderson",
+        "Emily Sanderson"
+      ],
+      "description": "Come celebrate the release of The Fires of December and listen to Brandon and Emily’s special keynote address. We can’t say too much more—there’s always another secret!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/34/98/3/119eb858-255d-4f80-860b-be7e7eb63e5a.png"
+    },
+    {
       "id": 960067,
       "title": "Livestream—Fires of December Release Event",
       "date": "2026-12-03",
-      "start": "2026-12-03T18:30:00",
+      "start": "2026-12-03T19:00:00",
       "end": "2026-12-03T20:30:00",
       "locationId": "75501",
       "location": "The Hearth (Room 251 ABC)",
@@ -2026,7 +2060,7 @@
       "id": 960068,
       "title": "Livestream—Fires of December Release Event",
       "date": "2026-12-03",
-      "start": "2026-12-03T18:30:00",
+      "start": "2026-12-03T19:00:00",
       "end": "2026-12-03T20:30:00",
       "locationId": "75502",
       "location": "The Library (Room 251)",
@@ -2054,6 +2088,21 @@
       "panelists": [],
       "description": "Can you uncover the Demon before it's too late… or will you be the one deceiving everyone?\n\nWelcome to Blood on the Clocktower, a wildly entertaining social deduction game filled with mystery, deception, laughter, and unexpected twists! In a village plagued by an evil Demon, every player has a unique ability, a secret identity, and a part to play. Work together to uncover the truth, spin convincing lies, form alliances, and question everything you think you know.\n\nUnlike many social deduction games, death isn't the end! Everyone remains involved until the very last moment, and even the most trustworthy information might be misleading.\n\nWhether you're a master of deception, a budding detective, or simply looking to meet new people and have a great time, there's a place for you in Ravenswood Bluff.\n\nNew players are absolutely welcome! No experience is necessary, and your Storyteller will guide you through everything you need to know.\n\nCome make new friends, tell a few lies, and create stories you'll be talking about long after the game ends. Sign up and see if you have what it takes to outwit the village!\n\nBase III Choice | All Experience Levels\n\nYour game, your choice! Players will vote on which of the three base scripts to play: Trouble Brewing, Bad Moon Rising, or Sects & Violets. A great option for players who enjoy the original scripts and want to decide together what kind of mystery to unravel.",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/41/39/62/9934bfa4-2af5-4902-ae33-89cea7fb8c36.png"
+    },
+    {
+      "id": 960681,
+      "title": "Crownfall Tournament (ADA)",
+      "date": "2026-12-04",
+      "start": "2026-12-04T09:30:00",
+      "end": "2026-12-04T11:00:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 959189,
@@ -2463,7 +2512,7 @@
         "Featured Guest"
       ],
       "panelists": [],
-      "description": "Get ready to meet Matt Dinniman and Jeff Hays and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Friday, December 4, 2026\nTime: 11:00 AM–12:30 PM\nLocation: Dragonsteel Signing Area, Table 3\n\nSigning Guidelines\n\nYou may have up to four books signed. One book may be personalized, while the remaining three may receive signatures only.\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 10:45 AM. Please check in during the first hour of your signing window, no later than 12:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
+      "description": "Get ready to meet Matt Dinniman and Jeff Hays and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Friday, December 4, 2026\n\nTime: 11:00 AM–12:30 PM\n\nLocation: Dragonsteel Signing Area, Table 3\n\nSigning Guidelines\n\nMatt Dinniman Signing Guidelines:\n\n• No posed photos or selfies but taking candid photos of Matt while he signs is okay\n\n• Two items signed/personalized per person (Matt will not sign feet)\n\n• Personalization is limited to name only (no crawler numbers, drawings, quotes, etc.)\n\n• Matt does not have luggage space to take gifts with him. Please send gifts to the following address:\n\nM. Dinniman\n\n7850 N Silverbell Rd Ste 114 - 321\n\nTucson, AZ 85743\n\n• Address to M. Dinniman NOT Matt Dinniman. This address can also be found on the FAQ page of Matt’s website, mattdinniman.com\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 10:45 AM. Please check in during the first hour of your signing window, no later than 12:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/69/76/94/3770e111-c178-4389-a0e6-ea52a8a8846a.png"
     },
     {
@@ -2754,8 +2803,23 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/62/8/75/001c6cef-871d-4650-8036-3918885e0717.png"
     },
     {
+      "id": 960674,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-04",
+      "start": "2026-12-04T12:00:00",
+      "end": "2026-12-04T13:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
+    },
+    {
       "id": 960274,
-      "title": "Live Auctions of the Cosmere in the Town Square",
+      "title": "Live Auctions of the Cosmere in the Plaza",
       "date": "2026-12-04",
       "start": "2026-12-04T12:30:00",
       "end": "2026-12-04T13:00:00",
@@ -2765,6 +2829,19 @@
       "panelists": [],
       "description": "Rare Collectible. Live Bidding. 100% of donations raised will go to the charity partners seen at Nexus!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/52/22/79/ab7f8f61-f5d7-4080-9a50-6d551705b3a2.png"
+    },
+    {
+      "id": 960669,
+      "title": "Nerdforge Meet & Greet",
+      "date": "2026-12-04",
+      "start": "2026-12-04T12:30:00",
+      "end": "2026-12-04T13:30:00",
+      "locationId": "75533",
+      "location": "Signing Area (Exhibit Hall C )",
+      "categories": [],
+      "panelists": [],
+      "description": "Meet the talented creators, Martina and Hansi from Nerdforge!! Whether you're a longtime fan or discovering their work for the first time, come say hello, share your love of making, ask questions, and get inspired by the creativity that brings imagination to life!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/28/66/31/637982cd-4ee8-4beb-8169-b6c59d706e75.png"
     },
     {
       "id": 960281,
@@ -3255,6 +3332,21 @@
       "imageUrl": null
     },
     {
+      "id": 960675,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-04",
+      "start": "2026-12-04T14:00:00",
+      "end": "2026-12-04T15:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
+    },
+    {
       "id": 960197,
       "title": "Cosplay Meetup: Radiants & Spren",
       "date": "2026-12-04",
@@ -3550,7 +3642,7 @@
     },
     {
       "id": 954066,
-      "title": "Fanderlanch Act 2",
+      "title": "Fanderlanche Act 2",
       "date": "2026-12-04",
       "start": "2026-12-04T15:30:00",
       "end": "2026-12-04T15:45:00",
@@ -3637,6 +3729,21 @@
       "panelists": [],
       "description": "Play against Ryan Cahill in \"The Bound and the Broken: Trading Card Game\"!\n\n\"In The Bound and The Broken: Trading Card Game\" the story is yours tell. Players build their decks with one goal in mind: victory. Assemble a host of unforgettable characters, indomitable dragons, and legendary warriors to battle your opponent across your chosen plots, with the fate of the entire world at stake. In this fast-paced gauntlet, every choice matters. Can you be the hero who wins the day?",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/62/8/75/001c6cef-871d-4650-8036-3918885e0717.png"
+    },
+    {
+      "id": 960676,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-04",
+      "start": "2026-12-04T16:00:00",
+      "end": "2026-12-04T17:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 954067,
@@ -3925,22 +4032,19 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/16/42/25/5deaa247-b81b-4915-9d69-d45a03c37782.png"
     },
     {
-      "id": 954068,
-      "title": "The Science of Allomancy",
+      "id": 960677,
+      "title": "Crownfall Tournament",
       "date": "2026-12-04",
-      "start": "2026-12-04T17:30:00",
-      "end": "2026-12-04T18:45:00",
-      "locationId": "75502",
-      "location": "The Library (Room 251)",
+      "start": "2026-12-04T18:00:00",
+      "end": "2026-12-04T19:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
       "categories": [
-        "Silverlight University"
+        "Gaming"
       ],
-      "panelists": [
-        "Evan Leikam",
-        "Lee Falin"
-      ],
-      "description": "Join our panelists as they seek to show how Allomancy could work in reality using physics and biology.  \n\nWhat happens when you put Allomancy through the scientific method? Could a Coinshot really launch themselves through the air? How would burning metals affect the human body? And just how much of Scadrial's magic could hold up under the laws of physics? \n\nThey won't just explain the magic—they'll put it to the test!",
-      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/9/65/92/21fadde0-24e5-4d4e-b0b6-f916be8e1f65.png"
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 960203,
@@ -4079,6 +4183,21 @@
       ],
       "description": "Come watch the masters at work as they paint something for charity.",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/69/72/7/82f8f756-3a95-4c9b-b2cd-51430cc47212.png"
+    },
+    {
+      "id": 960682,
+      "title": "Crownfall Tournament (ADA)",
+      "date": "2026-12-05",
+      "start": "2026-12-05T09:30:00",
+      "end": "2026-12-05T11:00:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 959187,
@@ -4231,6 +4350,23 @@
       ],
       "description": "We all have that special someone in our lives who we just KNOW would love the Cosmere, if only we could convince them to pick up a book! But where should they begin? Mistborn? Tress? Do we dare suggest the Stormlight Archive? One wrong move and they might never trust our book recommendations again! \n\nWe've all tried it, and some of us have failed. But that's okay—you're strong for being here, willing to learn.\n\nIt's time to prepare for the daunting task of introducing your loved ones to Brandon Sanderson's universe. Because choosing someone's first Cosmere book isn't just a recommendation. It's a responsibility. Their DESTINY is in your hands!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/13/36/38/ef27ee48-203d-49f1-ae50-331efdf5cd9c.png"
+    },
+    {
+      "id": 956487,
+      "title": "Story Time: The Wandersail",
+      "date": "2026-12-05",
+      "start": "2026-12-05T10:30:00",
+      "end": "2026-12-05T11:15:00",
+      "locationId": "75502",
+      "location": "The Library (Room 251)",
+      "categories": [
+        "Cosmere"
+      ],
+      "panelists": [
+        "Steve Argyle"
+      ],
+      "description": "Join the artist, Steve Argyle, as he reads the beloved story The Wandersail.",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/52/94/5/6c4b6091-c99d-4e60-a05e-044866eecc66.png"
     },
     {
       "id": 959612,
@@ -4448,7 +4584,7 @@
         "Featured Guest"
       ],
       "panelists": [],
-      "description": "Get ready to meet Matt Dinniman and Jeff Hays and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Saturday, December 5, 2026\nTime: 11:00 AM–12:30 PM\nLocation: Dragonsteel Signing Area, Table 5\n\nSigning Guidelines\n\nYou may have up to four books signed. One book may be personalized, while the remaining three may receive signatures only.\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 10:45 AM. Please check in during the first hour of your signing window, no later than 12:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
+      "description": "Get ready to meet Matt Dinniman and Jeff Hays and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Saturday, December 5, 2026\n\nTime: 11:00 AM–12:30 PM\n\nLocation: Dragonsteel Signing Area, Table 5\n\nSigning Guidelines\n\nMatt Dinniman Signing Guidelines:\n\n• No posed photos or selfies but taking candid photos of Matt while he signs is okay\n\n• Two items signed/personalized per person (Matt will not sign feet)\n\n• Personalization is limited to name only (no crawler numbers, drawings, quotes, etc.)\n\n• Matt does not have luggage space to take gifts with him. Please send gifts to the following address:\n\nM. Dinniman\n\n7850 N Silverbell Rd Ste 114 - 321\n\nTucson, AZ 85743\n\n• Address to M. Dinniman NOT Matt Dinniman. This address can also be found on the FAQ page of Matt’s website, mattdinniman.com\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 10:45 AM. Please check in during the first hour of your signing window, no later than 12:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/20/63/30/8ee8cb85-aa94-4c43-be4a-c8cd83c7c759.png"
     },
     {
@@ -4534,23 +4670,6 @@
       ],
       "description": "Every villain is the hero of their own story. Or at least, that's what they'd have you believe. But what happens when the line between good and evil isn't so easily drawn? \n\nOur panelists will explore characters that challenge our understanding of right and wrong. What really makes someone a villain? How does power change their perspective? \n\nFrom well-intentioned antagonists to beings whose motives are beyond human understanding, we'll explore the moral grey areas that make these characters so compelling. Maybe the only real difference between a hero and a villain is who tells the story.",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/44/51/37/3ba94019-5dd4-4702-8bcb-1d31fdf8fc3e.png"
-    },
-    {
-      "id": 956487,
-      "title": "Story Time: The Wandersail",
-      "date": "2026-12-05",
-      "start": "2026-12-05T11:30:00",
-      "end": "2026-12-05T12:15:00",
-      "locationId": "75501",
-      "location": "The Hearth (Room 251 ABC)",
-      "categories": [
-        "Cosmere"
-      ],
-      "panelists": [
-        "Steve Argyle"
-      ],
-      "description": "Join the artist, Steve Argyle, as he reads the beloved story The Wandersail.",
-      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/52/94/5/6c4b6091-c99d-4e60-a05e-044866eecc66.png"
     },
     {
       "id": 956501,
@@ -4705,6 +4824,21 @@
       "panelists": [],
       "description": "In The Bound and The Broken: Trading Card Game the story is yours tell. Players build their decks with one goal in mind: victory. Assemble a host of unforgettable characters, indomitable dragons, and legendary warriors to battle your opponent across your chosen plots, with the fate of the entire world at stake. In this fast-paced gauntlet, every choice matters. Can you be the hero who wins the day?",
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/62/8/75/001c6cef-871d-4650-8036-3918885e0717.png"
+    },
+    {
+      "id": 960678,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-05",
+      "start": "2026-12-05T12:00:00",
+      "end": "2026-12-05T13:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 960204,
@@ -5027,19 +5161,6 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/76/32/59/a3990073-a8bc-4a1c-960f-70d0c7de7844.png"
     },
     {
-      "id": 960461,
-      "title": "Janci Patterson Signing | Saturday, December 5 (Ticket Required)",
-      "date": "2026-12-05",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T14:30:00",
-      "locationId": "75533",
-      "location": "Signing Area (Exhibit Hall C )",
-      "categories": [],
-      "panelists": [],
-      "description": "Get ready to meet Janci Patterson and have your books signed at Dragonsteel Nexus 2026!\n\nA signing ticket is required to participate. Adding this event to your schedule does not qualify as a valid signing ticket.\n\nSigning Details\n\nDate: Saturday, December 5, 2026\nTime: 1:00 PM–2:30 PM\nLocation: Dragonsteel Signing Area, Table 7\n\nSigning Guidelines\n\nYou may have up to four books signed. One book may be personalized, while the remaining three may receive signatures only.\n\nAttendees may begin lining up 15 minutes before their assigned signing session, starting at 12:45 PM. Please check in during the first hour of your signing window, no later than 2:00 PM, to keep your place in line.\n\nPlus-ones are not permitted.\n\nAuthors are only scheduled to be available during their assigned signing window. If you arrive after the check-in deadline or miss your session, we cannot guarantee an opportunity to get your books signed.\n\nWe look forward to seeing you at Dragonsteel Nexus 2026!",
-      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/63/81/74/57b9fc81-5bd1-4460-916b-decb2db2af4f.png"
-    },
-    {
       "id": 960463,
       "title": "Joe Abercrombie Signing | Saturday, December 5 (Ticket Required)",
       "date": "2026-12-05",
@@ -5089,7 +5210,7 @@
     },
     {
       "id": 960276,
-      "title": "Live Auctions of the Cosmere in the Town Square",
+      "title": "Live Auctions of the Cosmere in the Plaza",
       "date": "2026-12-05",
       "start": "2026-12-05T13:30:00",
       "end": "2026-12-05T14:00:00",
@@ -5248,6 +5369,21 @@
       "panelists": [],
       "description": "Learn how to play Luminous, a 1v1 expandable card game where factions vie for control of a mysterious continent. Players will use pre-constructed decks from our starter set, The Wanderers. After completing their match, players will receive a limited, alternate frame promo of \"\"Quinn, Crown Prince\"\" as a reward.",
       "imageUrl": null
+    },
+    {
+      "id": 960679,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-05",
+      "start": "2026-12-05T14:00:00",
+      "end": "2026-12-05T15:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
     },
     {
       "id": 960212,
@@ -5574,6 +5710,21 @@
       "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/62/8/75/001c6cef-871d-4650-8036-3918885e0717.png"
     },
     {
+      "id": 960680,
+      "title": "Crownfall Tournament",
+      "date": "2026-12-05",
+      "start": "2026-12-05T16:00:00",
+      "end": "2026-12-05T17:30:00",
+      "locationId": "75844",
+      "location": "Kingseat Casino",
+      "categories": [
+        "Gaming"
+      ],
+      "panelists": [],
+      "description": "Calling all Hexers!\n\nVisit the Kingseat Casinoto play a brand new game, just for you! Hexers all agree it's great!\n\nValor warned against games of chance, and shards help those who look too hard into the future. But for those who learn to ride the line, fortune awaits!\n\nFOR A LIMITED TIME ONLY:FREE TOKENS FOR ALL HEXERS!",
+      "imageUrl": "https://conv-prod-app.s3.amazonaws.com/tmp/8/36/22/95d36e05-2cac-4491-8282-2d6bcff89ec3.png"
+    },
+    {
       "id": 953033,
       "title": "Cosmedicine",
       "date": "2026-12-05",
@@ -5789,7 +5940,7 @@
     },
     {
       "id": 953024,
-      "title": "Fanderlanch Act 3",
+      "title": "Fanderlanche Act 3",
       "date": "2026-12-05",
       "start": "2026-12-05T18:30:00",
       "end": "2026-12-05T19:00:00",
